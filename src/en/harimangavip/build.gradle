@@ -1,0 +1,17 @@
+ext {
+    extName = 'Harimanga.vip'
+    extClass = '.HarimangaVip'
+    themePkg = 'madara'
+    baseUrl = 'https://www.harimanga.vip'
+    overrideVersionCode = 1
+
+    isNsfw = true
+
+    pkgNameSuffix = 'harimangavip'
+}
+
+apply from: "$rootDir/common.gradle"
+
+dependencies {
+    implementation(project(":lib-multisrc:madara"))
+}
